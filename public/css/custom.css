@@ -1,0 +1,79 @@
+/* Page background */
+body {
+    background: linear-gradient(120deg, #f1f5f9, #e2e8f0);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Card styling */
+.card {
+    border-radius: 18px;
+    border: none;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+    background: white;
+}
+
+/* Heading */
+h2 {
+    font-weight: 700;
+    color: #1e293b;
+}
+
+/* Subtitle */
+.text-muted {
+    font-size: 0.95rem;
+}
+
+/* Button group layout */
+.d-flex {
+    flex-wrap: wrap;
+}
+
+/* Buttons consistent look */
+.btn {
+    min-width: 155px;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 10px 18px;
+    transition: all 0.15s ease-in-out;
+}
+
+/* Button hover lift */
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+}
+
+/* Admin button alignment */
+.btn-outline-dark {
+    border-width: 2px;
+}
+
+/* HR styled separator */
+hr {
+    border-top: 2px dashed #e5e7eb;
+}
+
+/* Ticket link style */
+a[href*="track_status"] {
+    display: inline-block;
+    margin-top: 5px;
+    font-weight: 600;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a[href*="track_status"]:hover {
+    text-decoration: underline;
+}
+
+/* Responsive mobile spacing */
+@media (max-width: 575px) {
+    .btn {
+        width: 100%;
+    }
+
+    .ms-auto {
+        margin-left: 0 !important;
+        width: 100%;
+    }
+}

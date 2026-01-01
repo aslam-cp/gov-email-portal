@@ -1,0 +1,3 @@
+name,designation,department,pen_emp_id,office_address,office_location,district,mobile,dob,retirement_date,preferred_mail,communication_mail,communication_mobile,registered_mobile
+Muhammed Aslam,Developer,IT,EMP001,Office Addr,Trivandrum,Trivandrum,9876543210,01-01-1996,01-01-2060,ma@example.com,ma.comm@example.com,9876543210,9876543210
+prnav k,Developer,IT,EMP002,Pattom,Trivandrum,Trivandrum,7025715578,27-05-2003,27-03-2030,aslam,akh041781@gmail.com,,7025715578
